@@ -1,0 +1,456 @@
+.hero {
+  position: relative;
+  min-height: calc(100svh - 76px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      circle at 50% 42%,
+      rgba(79, 70, 229, 0.08),
+      transparent 34%
+    ),
+    #050507;
+  color: #ffffff;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    );
+  background-size: 72px 72px;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 20%,
+    black 75%,
+    transparent
+  );
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 65vw;
+  height: 65vw;
+  max-width: 900px;
+  max-height: 900px;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    rgba(99, 102, 241, 0.075) 0%,
+    rgba(99, 102, 241, 0.025) 28%,
+    transparent 68%
+  );
+  filter: blur(30px);
+}
+
+.heroInner {
+  width: min(1440px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 96px 0 110px;
+  text-align: center;
+}
+
+/* -------------------------------------------------
+   FLOWTOXY WORDMARK
+------------------------------------------------- */
+
+.wordmark {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  outline: none;
+  margin-bottom: 56px;
+
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  font-size: clamp(5rem, 15vw, 13.5rem);
+  font-weight: 850;
+  line-height: 0.82;
+  letter-spacing: -0.075em;
+
+  transform: translateZ(0);
+  transition:
+    transform 500ms cubic-bezier(0.16, 1, 0.3, 1),
+    letter-spacing 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.wordmark::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -22px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+  opacity: 0.5;
+  transition:
+    opacity 500ms ease,
+    transform 500ms ease;
+}
+
+.wordmark:hover,
+.wordmark:focus-visible,
+.wordmark.active {
+  transform: scale(1.025);
+  letter-spacing: -0.06em;
+}
+
+.wordmark:hover::before,
+.wordmark:focus-visible::before,
+.wordmark.active::before {
+  opacity: 0.9;
+  transform: scaleX(1.08);
+}
+
+.flow,
+.toxy {
+  position: relative;
+  display: inline-block;
+  transition:
+    color 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    background 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flow {
+  color: #5ee7ff;
+  background: linear-gradient(
+    115deg,
+    #5ee7ff 0%,
+    #60a5fa 42%,
+    #818cf8 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.toxy {
+  color: #c084fc;
+  background: linear-gradient(
+    115deg,
+    #c084fc 0%,
+    #a78bfa 45%,
+    #f0abfc 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.wordmark:hover .flow,
+.wordmark:focus-visible .flow,
+.wordmark.active .flow {
+  background: linear-gradient(
+    115deg,
+    #ffffff 0%,
+    #67e8f9 38%,
+    #818cf8 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter:
+    drop-shadow(0 0 18px rgba(94, 231, 255, 0.3))
+    drop-shadow(0 0 48px rgba(96, 165, 250, 0.12));
+  transform: translateY(-3px);
+}
+
+.wordmark:hover .toxy,
+.wordmark:focus-visible .toxy,
+.wordmark.active .toxy {
+  background: linear-gradient(
+    115deg,
+    #818cf8 0%,
+    #c084fc 48%,
+    #ffffff 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter:
+    drop-shadow(0 0 18px rgba(192, 132, 252, 0.32))
+    drop-shadow(0 0 48px rgba(240, 171, 252, 0.12));
+  transform: translateY(-3px);
+}
+
+/* A moving reflection passes across the actual wordmark. */
+.wordmark::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  left: -18%;
+  width: 7%;
+  min-width: 18px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  filter: blur(8px);
+  opacity: 0;
+  transform: skewX(-18deg);
+  pointer-events: none;
+}
+
+.wordmark:hover::after,
+.wordmark:focus-visible::after,
+.wordmark.active::after {
+  opacity: 0.55;
+  animation: wordmarkSweep 1.15s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@keyframes wordmarkSweep {
+  from {
+    left: -18%;
+  }
+
+  to {
+    left: 112%;
+  }
+}
+
+/* -------------------------------------------------
+   TEXT CONTENT
+------------------------------------------------- */
+
+.content {
+  width: min(760px, 100%);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 20px;
+  color: #a5b4fc;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.content h1 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.description {
+  width: min(680px, 100%);
+  margin: 26px auto 0;
+  color: #9ca3af;
+  font-size: clamp(0.98rem, 1.4vw, 1.12rem);
+  line-height: 1.75;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 38px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 0 21px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    background 220ms ease,
+    color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.primaryButton {
+  color: #050507;
+  background: #f8fafc;
+  border: 1px solid #f8fafc;
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(255, 255, 255, 0.12);
+}
+
+.secondaryButton {
+  color: #d1d5db;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.secondaryButton:hover {
+  transform: translateY(-2px);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.055);
+}
+
+/* -------------------------------------------------
+   BOTTOM META
+------------------------------------------------- */
+
+.bottomLine {
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #52525b;
+  font-size: 0.63rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.bottomLine span:first-child {
+  color: #71717a;
+}
+
+/* -------------------------------------------------
+   RESPONSIVE
+------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .heroInner {
+    width: min(100% - 40px, 760px);
+    padding: 76px 0 100px;
+  }
+
+  .wordmark {
+    margin-bottom: 48px;
+  }
+
+  .bottomLine {
+    left: 20px;
+    right: 20px;
+  }
+
+  .bottomLine span:nth-child(2) {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: calc(100svh - 68px);
+  }
+
+  .heroInner {
+    width: min(100% - 28px, 600px);
+    padding: 62px 0 92px;
+  }
+
+  .wordmark {
+    font-size: clamp(3.8rem, 18vw, 7rem);
+    letter-spacing: -0.08em;
+    margin-bottom: 42px;
+  }
+
+  .wordmark:hover,
+  .wordmark:focus-visible,
+  .wordmark.active {
+    letter-spacing: -0.065em;
+  }
+
+  .content h1 {
+    font-size: clamp(1.85rem, 8vw, 2.8rem);
+    line-height: 1.08;
+  }
+
+  .content h1 br {
+    display: none;
+  }
+
+  .description {
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+
+  .actions {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: min(100%, 300px);
+  }
+
+  .bottomLine {
+    bottom: 16px;
+    font-size: 0.55rem;
+  }
+
+  .bottomLine span:last-child {
+    margin-left: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wordmark,
+  .flow,
+  .toxy,
+  .wordmark::before,
+  .primaryButton,
+  .secondaryButton {
+    transition: none;
+  }
+
+  .wordmark:hover::after,
+  .wordmark:focus-visible::after,
+  .wordmark.active::after {
+    animation: none;
+  }
+}

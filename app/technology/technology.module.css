@@ -1,0 +1,550 @@
+.page {
+  overflow: hidden;
+  background: #f5f5f2;
+  color: #111;
+}
+
+.hero {
+  position: relative;
+  min-height: 88vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 160px 6vw 100px;
+  background: #090909;
+  color: #f5f5f2;
+  isolation: isolate;
+}
+
+.heroGlow {
+  position: absolute;
+  width: 620px;
+  height: 620px;
+  right: -180px;
+  top: 40px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.025) 38%,
+    transparent 70%
+  );
+  filter: blur(10px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.heroInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.eyebrow,
+.sectionLabel {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin-bottom: 34px;
+  color: #999;
+}
+
+.hero h1 {
+  max-width: 1050px;
+  margin: 0;
+  font-size: clamp(4rem, 9vw, 9.2rem);
+  line-height: 0.88;
+  letter-spacing: -0.075em;
+  font-weight: 600;
+}
+
+.hero h1 span {
+  display: block;
+  color: #737373;
+}
+
+.heroDescription {
+  max-width: 700px;
+  margin: 50px 0 0;
+  color: #aaa;
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+  line-height: 1.7;
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 42px;
+}
+
+.heroMeta span {
+  padding: 9px 13px;
+  border: 1px solid #2c2c2c;
+  border-radius: 999px;
+  color: #8f8f8f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+/* STACK */
+
+.stackSection {
+  padding: 140px 6vw;
+  background: #f5f5f2;
+}
+
+.sectionIntro,
+.architectureHeader {
+  width: min(1180px, 100%);
+  margin: 0 auto 75px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 80px;
+  align-items: end;
+}
+
+.sectionLabel {
+  color: #858585;
+  margin-bottom: 25px;
+}
+
+.sectionIntro h2,
+.architectureHeader h2,
+.mlIntro h2,
+.engineeringGrid h2,
+.futureInner h2 {
+  margin: 0;
+  font-size: clamp(2.7rem, 5vw, 5.6rem);
+  line-height: 0.95;
+  letter-spacing: -0.065em;
+  font-weight: 600;
+}
+
+.sectionIntro > p,
+.architectureHeader > p {
+  margin: 0;
+  color: #686868;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.techGrid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #d5d5d1;
+  border: 1px solid #d5d5d1;
+}
+
+.techCard {
+  min-height: 330px;
+  padding: 30px;
+  background: #f5f5f2;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 250ms ease,
+    background 250ms ease;
+}
+
+.techCard:hover {
+  transform: translateY(-5px);
+  background: #ffffff;
+}
+
+.techCardTop,
+.techCardFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.techCardTop {
+  color: #8b8b8b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.techCard h3 {
+  margin: auto 0 18px;
+  font-size: clamp(2rem, 3vw, 3rem);
+  letter-spacing: -0.06em;
+}
+
+.techCard p {
+  margin: 0 0 40px;
+  color: #6f6f6f;
+  line-height: 1.7;
+}
+
+.techCardFooter {
+  padding-top: 18px;
+  border-top: 1px solid #d9d9d5;
+  color: #777;
+  font-size: 11px;
+}
+
+/* ARCHITECTURE */
+
+.architectureSection {
+  padding: 140px 6vw;
+  background: #101010;
+  color: #f4f4f1;
+}
+
+.architectureHeader > p {
+  color: #989898;
+}
+
+.architecture {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  border-top: 1px solid #303030;
+}
+
+.architectureRow {
+  position: relative;
+  min-height: 170px;
+  padding: 35px 0;
+  display: grid;
+  grid-template-columns: 100px 1fr 270px;
+  gap: 45px;
+  align-items: center;
+  border-bottom: 1px solid #303030;
+}
+
+.layerNumber {
+  color: #666;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.layerMain h3 {
+  margin: 0 0 12px;
+  font-size: 1.65rem;
+  letter-spacing: -0.04em;
+}
+
+.layerMain p {
+  max-width: 650px;
+  margin: 0;
+  color: #919191;
+  line-height: 1.65;
+}
+
+.layerTech {
+  color: #a7a7a7;
+  font-size: 11px;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+}
+
+.connector {
+  position: absolute;
+  bottom: -13px;
+  left: 47px;
+  z-index: 2;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #383838;
+  border-radius: 50%;
+  background: #101010;
+  color: #777;
+  font-size: 11px;
+}
+
+/* MACHINE LEARNING */
+
+.mlSection {
+  padding: 150px 6vw;
+  background: #e9e9e5;
+}
+
+.mlIntro {
+  width: min(1180px, 100%);
+  margin: 0 auto 85px;
+}
+
+.mlIntro h2 {
+  max-width: 850px;
+}
+
+.mlIntro p {
+  max-width: 620px;
+  margin: 35px 0 0;
+  color: #6c6c6c;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.mlPipeline {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  background: #cfcfcb;
+  border: 1px solid #cfcfcb;
+}
+
+.mlStage {
+  position: relative;
+  min-height: 260px;
+  padding: 27px;
+  background: #e9e9e5;
+}
+
+.mlStageNumber {
+  margin-bottom: 85px;
+  color: #858585;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.mlStage h3 {
+  margin: 0 0 12px;
+  font-size: 1.45rem;
+  letter-spacing: -0.04em;
+}
+
+.mlStage p {
+  margin: 0;
+  color: #727272;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.pipelineArrow {
+  position: absolute;
+  top: 50%;
+  right: -12px;
+  z-index: 2;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9e9e5;
+  color: #777;
+  transform: translateY(-50%);
+  font-size: 11px;
+}
+
+/* ENGINEERING */
+
+.engineeringSection {
+  padding: 150px 6vw;
+  background: #f5f5f2;
+}
+
+.engineeringGrid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 110px;
+}
+
+.engineeringLead {
+  max-width: 620px;
+  margin: 40px 0 0;
+  color: #686868;
+  line-height: 1.75;
+}
+
+.engineeringPoints {
+  border-top: 1px solid #d1d1cd;
+}
+
+.engineeringPoints article {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 20px;
+  padding: 30px 0;
+  border-bottom: 1px solid #d1d1cd;
+}
+
+.engineeringPoints article > span {
+  color: #999;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.engineeringPoints h3 {
+  margin: 0 0 9px;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.engineeringPoints p {
+  max-width: 500px;
+  margin: 0;
+  color: #777;
+  line-height: 1.65;
+}
+
+/* FUTURE */
+
+.futureSection {
+  padding: 170px 6vw;
+  background: #090909;
+  color: #f4f4f1;
+}
+
+.futureInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.futureInner h2 {
+  max-width: 900px;
+}
+
+.futureInner p {
+  max-width: 650px;
+  margin: 40px 0 0;
+  color: #969696;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.futureLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 45px;
+  padding: 15px 20px;
+  border: 1px solid #363636;
+  border-radius: 999px;
+  color: #f4f4f1;
+  text-decoration: none;
+  font-size: 13px;
+  transition:
+    background 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
+}
+
+.futureLink:hover {
+  background: #171717;
+  border-color: #555;
+  transform: translateY(-2px);
+}
+
+.futureLink span {
+  color: #888;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .sectionIntro,
+  .architectureHeader {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .techGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mlPipeline {
+    grid-template-columns: 1fr;
+  }
+
+  .mlStage {
+    min-height: 190px;
+  }
+
+  .mlStageNumber {
+    margin-bottom: 45px;
+  }
+
+  .pipelineArrow {
+    top: auto;
+    right: 50%;
+    bottom: -12px;
+    transform: translateX(50%) rotate(90deg);
+  }
+
+  .engineeringGrid {
+    grid-template-columns: 1fr;
+    gap: 70px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 82vh;
+    padding: 130px 6vw 70px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 16vw, 6rem);
+  }
+
+  .heroDescription {
+    margin-top: 35px;
+    font-size: 1rem;
+  }
+
+  .stackSection,
+  .architectureSection,
+  .mlSection,
+  .engineeringSection,
+  .futureSection {
+    padding: 95px 6vw;
+  }
+
+  .sectionIntro,
+  .architectureHeader {
+    margin-bottom: 55px;
+  }
+
+  .sectionIntro h2,
+  .architectureHeader h2,
+  .mlIntro h2,
+  .engineeringGrid h2,
+  .futureInner h2 {
+    font-size: clamp(2.5rem, 11vw, 4rem);
+  }
+
+  .techGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .techCard {
+    min-height: 290px;
+  }
+
+  .architectureRow {
+    grid-template-columns: 45px 1fr;
+    gap: 20px;
+  }
+
+  .layerTech {
+    grid-column: 2;
+  }
+
+  .connector {
+    left: 20px;
+  }
+
+  .engineeringPoints article {
+    grid-template-columns: 40px 1fr;
+    gap: 15px;
+  }
+}

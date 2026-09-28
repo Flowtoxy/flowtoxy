@@ -1,0 +1,456 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: 165px 0 175px;
+  background: #f5f5f7;
+  color: #09090b;
+}
+
+.shell {
+  width: min(1280px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 27px;
+  border-bottom: 1px solid rgba(9, 9, 11, 0.12);
+}
+
+.label {
+  display: flex;
+  gap: 16px;
+  color: #18181b;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.label span:first-child {
+  color: #6366f1;
+}
+
+.meta {
+  color: #71717a;
+  font-size: 0.6rem;
+  font-weight: 650;
+  letter-spacing: 0.13em;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+  padding: 90px 0 110px;
+}
+
+.eyebrow {
+  margin: 0 0 22px;
+  color: #6366f1;
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.intro h2 {
+  margin: 0;
+  font-size: clamp(3.5rem, 7vw, 7.2rem);
+  font-weight: 620;
+  letter-spacing: -0.07em;
+  line-height: 0.9;
+}
+
+.intro h2 span {
+  background: linear-gradient(
+    100deg,
+    #4f46e5,
+    #7c3aed 50%,
+    #c026d3
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.introCopy {
+  align-self: end;
+  max-width: 520px;
+}
+
+.introCopy p {
+  margin: 0;
+  color: #52525b;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.introCopy p + p {
+  margin-top: 22px;
+  color: #71717a;
+}
+
+/* SYSTEM DIAGRAM */
+
+.systemDiagram {
+  border-top: 1px solid rgba(9, 9, 11, 0.12);
+  border-bottom: 1px solid rgba(9, 9, 11, 0.12);
+}
+
+.diagramHeader {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 0;
+  color: #71717a;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.diagram {
+  padding: 20px 0 45px;
+}
+
+.diagramLayer {
+  display: grid;
+  grid-template-columns: 55px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  min-height: 82px;
+  padding: 0 25px;
+  border: 1px solid rgba(9, 9, 11, 0.11);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.42);
+  transition:
+    transform 250ms ease,
+    background 250ms ease,
+    border-color 250ms ease;
+}
+
+.diagramLayer:hover {
+  transform: translateX(6px);
+  border-color: rgba(99, 102, 241, 0.28);
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.diagramLayer.highlight {
+  border-color: rgba(99, 102, 241, 0.28);
+  background: linear-gradient(
+    100deg,
+    rgba(99, 102, 241, 0.08),
+    rgba(168, 85, 247, 0.04)
+  );
+}
+
+.diagramLayer > span {
+  color: #6366f1;
+  font-size: 0.62rem;
+  font-weight: 700;
+}
+
+.diagramLayer strong {
+  color: #18181b;
+  font-size: 0.78rem;
+  letter-spacing: 0.07em;
+}
+
+.diagramLayer small {
+  color: #71717a;
+  font-size: 0.65rem;
+}
+
+.connector {
+  width: 1px;
+  height: 27px;
+  margin: 0 0 0 52px;
+  background: #a1a1aa;
+}
+
+/* PRINCIPLES */
+
+.principlesHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: end;
+  padding: 140px 0 55px;
+}
+
+.principlesHeader h3 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4.8rem);
+  font-weight: 620;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+
+.principlesHeader > p {
+  max-width: 500px;
+  margin: 0;
+  color: #71717a;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.principles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(9, 9, 11, 0.12);
+  border-left: 1px solid rgba(9, 9, 11, 0.12);
+}
+
+.principle {
+  min-height: 270px;
+  padding: 25px;
+  border-right: 1px solid rgba(9, 9, 11, 0.12);
+  border-bottom: 1px solid rgba(9, 9, 11, 0.12);
+  transition:
+    background 250ms ease,
+    transform 250ms ease;
+}
+
+.principle:hover {
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.principleTop {
+  display: flex;
+  justify-content: space-between;
+  color: #71717a;
+  font-size: 0.58rem;
+  font-weight: 700;
+}
+
+.principleIcon {
+  color: #6366f1;
+  transition: transform 250ms ease;
+}
+
+.principle:hover .principleIcon {
+  transform: translate(3px, -3px);
+}
+
+.principle h4 {
+  margin: 65px 0 12px;
+  color: #18181b;
+  font-size: 1.15rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.principle p {
+  max-width: 320px;
+  margin: 0;
+  color: #71717a;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+/* AUTHORIZATION */
+
+.authorization {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 100px;
+  align-items: center;
+  margin-top: 145px;
+  padding: 65px;
+  border: 1px solid rgba(9, 9, 11, 0.1);
+  border-radius: 24px;
+  background: #09090b;
+  color: #ffffff;
+}
+
+.authorizationVisual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.authNode {
+  min-width: 105px;
+  padding: 18px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  text-align: center;
+}
+
+.authNode span {
+  color: #a1a1aa;
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.permissionNode {
+  border-color: rgba(129, 140, 248, 0.35);
+  background: rgba(99, 102, 241, 0.1);
+}
+
+.permissionNode span {
+  color: #c4b5fd;
+}
+
+.authArrow {
+  color: #6366f1;
+  font-size: 1rem;
+}
+
+.authorizationCopy {
+  max-width: 490px;
+}
+
+.authorizationCopy .eyebrow {
+  color: #818cf8;
+}
+
+.authorizationCopy h3 {
+  margin: 0;
+  font-size: clamp(2.3rem, 4vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+
+.authorizationCopy > p:last-child {
+  margin: 25px 0 0;
+  color: #8f8f98;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.bottomLine {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  padding-top: 28px;
+  margin-top: 75px;
+  border-top: 1px solid rgba(9, 9, 11, 0.12);
+}
+
+.bottomLine > span {
+  color: #71717a;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.bottomLine p {
+  max-width: 550px;
+  margin: 0;
+  color: #71717a;
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 950px) {
+  .section {
+    padding: 115px 0;
+  }
+
+  .shell {
+    width: min(100% - 40px, 760px);
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .introCopy {
+    max-width: 650px;
+  }
+
+  .principlesHeader {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .authorization {
+    grid-template-columns: 1fr;
+    gap: 60px;
+    padding: 45px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 90px 0;
+  }
+
+  .shell {
+    width: min(100% - 28px, 600px);
+  }
+
+  .meta {
+    display: none;
+  }
+
+  .intro {
+    padding: 65px 0 75px;
+  }
+
+  .intro h2 {
+    font-size: clamp(3rem, 15vw, 5rem);
+  }
+
+  .diagramHeader {
+    gap: 20px;
+  }
+
+  .diagramLayer {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .diagramLayer small {
+    grid-column: 2;
+  }
+
+  .connector {
+    margin-left: 32px;
+  }
+
+  .principlesHeader {
+    padding-top: 100px;
+  }
+
+  .principles {
+    grid-template-columns: 1fr;
+  }
+
+  .principle {
+    min-height: 230px;
+  }
+
+  .authorization {
+    margin-top: 100px;
+    padding: 28px;
+  }
+
+  .authorizationVisual {
+    flex-wrap: wrap;
+  }
+
+  .authNode {
+    min-width: 88px;
+  }
+
+  .authorizationCopy h3 {
+    font-size: 2.5rem;
+  }
+
+  .bottomLine {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

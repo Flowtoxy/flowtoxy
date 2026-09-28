@@ -1,0 +1,397 @@
+.page {
+  overflow: hidden;
+  background: #f4f4f1;
+  color: #111;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 88vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 150px 6vw 100px;
+  background: #090909;
+  color: #f4f4f1;
+}
+
+.heroInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.eyebrow,
+.sectionLabel {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin-bottom: 35px;
+  color: #888;
+}
+
+.hero h1 {
+  max-width: 1100px;
+  margin: 0;
+  font-size: clamp(4rem, 9.5vw, 9.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.075em;
+  font-weight: 600;
+}
+
+.hero h1 span {
+  display: block;
+  color: #777;
+}
+
+.hero p {
+  max-width: 670px;
+  margin: 50px 0 0;
+  color: #a0a0a0;
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+  line-height: 1.7;
+}
+
+.heroLine {
+  width: min(1180px, 100%);
+  margin-top: 75px;
+  height: 1px;
+  background: #292929;
+}
+
+.heroLine span {
+  display: block;
+  width: 28%;
+  height: 1px;
+  background: #777;
+}
+
+/* STATEMENT */
+
+.statementSection {
+  padding: 150px 6vw;
+  background: #f4f4f1;
+}
+
+.statementInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.sectionLabel {
+  margin-bottom: 28px;
+  color: #858585;
+}
+
+.statementInner h2 {
+  max-width: 1080px;
+  margin: 0;
+  font-size: clamp(2.8rem, 5.4vw, 6rem);
+  line-height: 0.98;
+  letter-spacing: -0.065em;
+  font-weight: 600;
+}
+
+.statementGrid {
+  max-width: 900px;
+  margin: 70px 0 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+}
+
+.statementGrid p {
+  margin: 0;
+  color: #6d6d6d;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* DIRECTIONS */
+
+.directionsSection {
+  padding: 150px 6vw;
+  background: #101010;
+  color: #f4f4f1;
+}
+
+.sectionHeader {
+  width: min(1180px, 100%);
+  margin: 0 auto 80px;
+}
+
+.sectionHeader .sectionLabel {
+  color: #777;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: clamp(3rem, 6vw, 6.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.07em;
+  font-weight: 600;
+}
+
+.directionGrid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid #303030;
+  border-left: 1px solid #303030;
+}
+
+.directionCard {
+  min-height: 330px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 50px;
+  border-right: 1px solid #303030;
+  border-bottom: 1px solid #303030;
+}
+
+.directionNumber {
+  color: #666;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.directionCard h3 {
+  margin: 0 0 15px;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  letter-spacing: -0.05em;
+}
+
+.directionCard p {
+  max-width: 470px;
+  margin: 0;
+  color: #909090;
+  line-height: 1.7;
+}
+
+/* FUTURE */
+
+.futureSection {
+  padding: 150px 6vw;
+  background: #e7e7e3;
+}
+
+.futureInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+  align-items: end;
+}
+
+.futureInner h2 {
+  margin: 0;
+  font-size: clamp(3rem, 5.7vw, 6rem);
+  line-height: 0.94;
+  letter-spacing: -0.07em;
+  font-weight: 600;
+}
+
+.futureCopy {
+  padding-bottom: 5px;
+}
+
+.futureCopy p {
+  margin: 0 0 25px;
+  color: #6d6d6d;
+  line-height: 1.75;
+}
+
+.futureCopy p:last-child {
+  margin-bottom: 0;
+}
+
+/* PRINCIPLES */
+
+.principlesSection {
+  padding: 150px 6vw;
+  background: #f4f4f1;
+}
+
+.principlesInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 120px;
+}
+
+.principlesIntro h2 {
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 5.5rem);
+  line-height: 0.94;
+  letter-spacing: -0.07em;
+}
+
+.principlesIntro p {
+  max-width: 420px;
+  margin: 35px 0 0;
+  color: #707070;
+  line-height: 1.75;
+}
+
+.principlesList {
+  border-top: 1px solid #d0d0cc;
+}
+
+.principle {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 25px;
+  padding: 28px 0;
+  border-bottom: 1px solid #d0d0cc;
+}
+
+.principle span {
+  color: #999;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.principle p {
+  max-width: 600px;
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* CLOSING */
+
+.closingSection {
+  padding: 175px 6vw;
+  background: #090909;
+  color: #f4f4f1;
+}
+
+.closingInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.closingInner .sectionLabel {
+  color: #777;
+}
+
+.closingInner h2 {
+  margin: 0;
+  max-width: 1000px;
+  font-size: clamp(3.5rem, 7vw, 8rem);
+  line-height: 0.9;
+  letter-spacing: -0.075em;
+  font-weight: 600;
+}
+
+.closingInner h2 span {
+  display: block;
+  color: #777;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 55px;
+  padding: 16px 21px;
+  border: 1px solid #373737;
+  border-radius: 999px;
+  color: #f4f4f1;
+  text-decoration: none;
+  font-size: 13px;
+  transition:
+    background 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
+}
+
+.cta:hover {
+  background: #171717;
+  border-color: #555;
+  transform: translateY(-2px);
+}
+
+.cta span {
+  color: #888;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .statementGrid,
+  .futureInner,
+  .principlesInner {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .directionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .principlesInner {
+    gap: 70px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 82vh;
+    padding: 130px 6vw 70px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 16vw, 6rem);
+  }
+
+  .hero p {
+    margin-top: 35px;
+    font-size: 1rem;
+  }
+
+  .statementSection,
+  .directionsSection,
+  .futureSection,
+  .principlesSection,
+  .closingSection {
+    padding: 95px 6vw;
+  }
+
+  .statementInner h2,
+  .sectionHeader h2,
+  .futureInner h2,
+  .principlesIntro h2 {
+    font-size: clamp(2.7rem, 12vw, 4.2rem);
+  }
+
+  .statementGrid {
+    margin-top: 50px;
+    gap: 30px;
+  }
+
+  .directionCard {
+    min-height: 290px;
+    padding: 28px;
+  }
+
+  .principle {
+    grid-template-columns: 40px 1fr;
+    gap: 15px;
+  }
+
+  .closingInner h2 {
+    font-size: clamp(3.1rem, 14vw, 5.5rem);
+  }
+}

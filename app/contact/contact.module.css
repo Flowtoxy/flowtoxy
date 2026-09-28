@@ -1,0 +1,394 @@
+.page {
+  overflow: hidden;
+  background: #f4f4f1;
+  color: #111;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 82vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 150px 6vw 100px;
+  background: #090909;
+  color: #f4f4f1;
+}
+
+.heroInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.eyebrow,
+.sectionLabel {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin-bottom: 35px;
+  color: #858585;
+}
+
+.hero h1 {
+  max-width: 1000px;
+  margin: 0;
+  font-size: clamp(4rem, 9vw, 9rem);
+  line-height: 0.88;
+  letter-spacing: -0.075em;
+  font-weight: 600;
+}
+
+.hero h1 span {
+  display: block;
+  color: #777;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 50px 0 0;
+  color: #9d9d9d;
+  font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+  line-height: 1.7;
+}
+
+.primaryEmail {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 42px;
+  color: #f4f4f1;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  text-decoration: none;
+  border-bottom: 1px solid #4a4a4a;
+  padding-bottom: 10px;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease;
+}
+
+.primaryEmail:hover {
+  color: #aaa;
+  border-color: #777;
+}
+
+.primaryEmail span {
+  color: #777;
+  font-size: 15px;
+}
+
+/* REASONS */
+
+.reasonsSection {
+  padding: 150px 6vw;
+  background: #f4f4f1;
+}
+
+.sectionHeader {
+  width: min(1180px, 100%);
+  margin: 0 auto 80px;
+}
+
+.sectionLabel {
+  margin-bottom: 28px;
+  color: #858585;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: clamp(3rem, 6vw, 6.2rem);
+  line-height: 0.93;
+  letter-spacing: -0.07em;
+  font-weight: 600;
+}
+
+.reasonGrid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #d0d0cc;
+  border: 1px solid #d0d0cc;
+}
+
+.reasonCard {
+  min-height: 330px;
+  padding: 32px;
+  background: #f4f4f1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition:
+    background 200ms ease,
+    transform 200ms ease;
+}
+
+.reasonCard:hover {
+  background: #fff;
+  transform: translateY(-4px);
+}
+
+.reasonNumber {
+  color: #999;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.reasonCard h3 {
+  margin: 0 0 15px;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  letter-spacing: -0.055em;
+}
+
+.reasonCard p {
+  max-width: 360px;
+  margin: 0;
+  color: #707070;
+  line-height: 1.7;
+}
+
+/* DIRECT */
+
+.directSection {
+  padding: 150px 6vw;
+  background: #e8e8e4;
+}
+
+.directInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+  align-items: end;
+}
+
+.directInner h2 {
+  margin: 0;
+  font-size: clamp(3rem, 5.5vw, 6rem);
+  line-height: 0.94;
+  letter-spacing: -0.07em;
+  font-weight: 600;
+}
+
+.directContent p {
+  max-width: 560px;
+  margin: 0;
+  color: #6d6d6d;
+  line-height: 1.8;
+}
+
+.emailLink {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  max-width: 560px;
+  margin-top: 40px;
+  padding: 20px 0;
+  border-top: 1px solid #c5c5c1;
+  border-bottom: 1px solid #c5c5c1;
+  color: #111;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 200ms ease;
+}
+
+.emailLink:hover {
+  color: #666;
+}
+
+.emailLink span:last-child {
+  color: #777;
+}
+
+/* OPTIWORK */
+
+.optiworkSection {
+  padding: 140px 6vw;
+  background: #f4f4f1;
+}
+
+.optiworkInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.productMark {
+  width: 130px;
+  height: 130px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #cfcfcb;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+}
+
+.optiworkInner h2 {
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.065em;
+  font-weight: 600;
+}
+
+.optiworkInner p {
+  max-width: 620px;
+  margin: 35px 0 0;
+  color: #707070;
+  line-height: 1.75;
+}
+
+.productLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 35px;
+  padding: 15px 20px;
+  border: 1px solid #c7c7c3;
+  border-radius: 999px;
+  color: #111;
+  text-decoration: none;
+  font-size: 13px;
+  transition:
+    background 200ms ease,
+    transform 200ms ease;
+}
+
+.productLink:hover {
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.productLink span {
+  color: #777;
+}
+
+/* CLOSING */
+
+.closingSection {
+  padding: 170px 6vw;
+  background: #090909;
+  color: #f4f4f1;
+}
+
+.closingInner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.closingInner .sectionLabel {
+  color: #777;
+}
+
+.closingInner h2 {
+  margin: 0;
+  max-width: 950px;
+  font-size: clamp(3.7rem, 7vw, 8rem);
+  line-height: 0.9;
+  letter-spacing: -0.075em;
+  font-weight: 600;
+}
+
+.closingInner h2 span {
+  display: block;
+  color: #777;
+}
+
+.closingCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 55px;
+  padding: 16px 21px;
+  border: 1px solid #373737;
+  border-radius: 999px;
+  color: #f4f4f1;
+  text-decoration: none;
+  font-size: 13px;
+  transition:
+    background 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
+}
+
+.closingCta:hover {
+  background: #171717;
+  border-color: #555;
+  transform: translateY(-2px);
+}
+
+.closingCta span {
+  color: #888;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .reasonGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .directInner {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .optiworkInner {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 80vh;
+    padding: 130px 6vw 70px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 16vw, 6rem);
+  }
+
+  .hero p {
+    margin-top: 35px;
+    font-size: 1rem;
+  }
+
+  .reasonsSection,
+  .directSection,
+  .optiworkSection,
+  .closingSection {
+    padding: 95px 6vw;
+  }
+
+  .sectionHeader h2,
+  .directInner h2,
+  .optiworkInner h2 {
+    font-size: clamp(2.7rem, 12vw, 4.3rem);
+  }
+
+  .reasonCard {
+    min-height: 280px;
+  }
+
+  .productMark {
+    width: 100px;
+    height: 100px;
+  }
+
+  .closingInner h2 {
+    font-size: clamp(3.1rem, 14vw, 5.5rem);
+  }
+}

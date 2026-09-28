@@ -1,0 +1,492 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: 165px 0 175px;
+  background: #070709;
+  color: #ffffff;
+}
+
+.shell {
+  width: min(1280px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 27px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #d4d4d8;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.label span:first-child {
+  color: #818cf8;
+}
+
+.meta {
+  color: #52525b;
+  font-size: 0.6rem;
+  font-weight: 650;
+  letter-spacing: 0.13em;
+}
+
+/* INTRO */
+
+.introduction {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+  padding: 90px 0 105px;
+}
+
+.eyebrow {
+  margin: 0 0 22px;
+  color: #818cf8;
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.headingColumn h2 {
+  margin: 0;
+  font-size: clamp(3.4rem, 7vw, 7.2rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 0.91;
+}
+
+.headingColumn h2 span {
+  background: linear-gradient(
+    100deg,
+    #67e8f9,
+    #818cf8 48%,
+    #c084fc
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.copyColumn {
+  align-self: end;
+  max-width: 540px;
+}
+
+.copyColumn p {
+  margin: 0;
+  color: #a1a1aa;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.copyColumn p + p {
+  margin-top: 22px;
+  color: #71717a;
+}
+
+/* STACK */
+
+.architecture {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.architectureHeader {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 0;
+  color: #52525b;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.technologyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-left: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.technologyCard {
+  position: relative;
+  min-height: 310px;
+  padding: 25px;
+  border-right: 1px solid rgba(255, 255, 255, 0.09);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+  transition:
+    background 300ms ease,
+    transform 300ms ease;
+}
+
+.technologyCard::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  right: -90px;
+  bottom: -90px;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.09);
+  filter: blur(30px);
+  transition: transform 400ms ease;
+}
+
+.technologyCard:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.technologyCard:hover::after {
+  transform: scale(1.5);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  color: #52525b;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.category {
+  color: #71717a;
+}
+
+.techMark {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  margin-top: 52px;
+  border: 1px solid rgba(129, 140, 248, 0.25);
+  border-radius: 12px;
+  color: #a5b4fc;
+  background: rgba(99, 102, 241, 0.07);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition:
+    transform 300ms ease,
+    border-color 300ms ease,
+    background 300ms ease;
+}
+
+.technologyCard:hover .techMark {
+  transform: translateY(-3px);
+  border-color: rgba(165, 180, 252, 0.5);
+  background: rgba(99, 102, 241, 0.13);
+}
+
+.technologyCard h3 {
+  margin: 22px 0 0;
+  color: #f4f4f5;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.technologyCard p {
+  max-width: 330px;
+  margin: 10px 0 0;
+  color: #71717a;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.cardLine {
+  position: absolute;
+  right: 25px;
+  bottom: 26px;
+  left: 25px;
+}
+
+.cardLine span {
+  display: block;
+  width: 34px;
+  height: 1px;
+  background: #6366f1;
+  transition: width 300ms ease;
+}
+
+.technologyCard:hover .cardLine span {
+  width: 70px;
+}
+
+/* INTELLIGENCE */
+
+.intelligence {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+  padding: 145px 0 125px;
+}
+
+.intelligenceVisual {
+  position: relative;
+  aspect-ratio: 1;
+  max-width: 540px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(99, 102, 241, 0.12),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    );
+  background-size: auto, 22px 22px;
+}
+
+.intelligenceVisual::before,
+.intelligenceVisual::after {
+  content: "";
+  position: absolute;
+  inset: 15%;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.intelligenceVisual::after {
+  inset: 29%;
+  border-color: rgba(129, 140, 248, 0.16);
+}
+
+.intelligenceCore {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 155px;
+  height: 155px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(165, 180, 252, 0.28);
+  border-radius: 50%;
+  background: rgba(12, 12, 16, 0.92);
+  box-shadow:
+    0 0 60px rgba(99, 102, 241, 0.12),
+    inset 0 0 30px rgba(99, 102, 241, 0.06);
+}
+
+.intelligenceCore span {
+  color: #71717a;
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.intelligenceCore strong {
+  margin: 8px 0;
+  background: linear-gradient(90deg, #67e8f9, #a78bfa, #d8b4fe);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.node {
+  position: absolute;
+  z-index: 3;
+  padding: 8px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  background: rgba(10, 10, 13, 0.92);
+  color: #a1a1aa;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.nodeOne {
+  top: 17%;
+  left: 24%;
+}
+
+.nodeTwo {
+  top: 25%;
+  right: 14%;
+}
+
+.nodeThree {
+  right: 19%;
+  bottom: 22%;
+}
+
+.nodeFour {
+  bottom: 18%;
+  left: 18%;
+}
+
+.intelligenceCopy {
+  max-width: 520px;
+}
+
+.intelligenceCopy h3 {
+  margin: 0;
+  color: #f4f4f5;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+
+.intelligenceCopy > p:not(.eyebrow) {
+  margin: 28px 0 0;
+  color: #85858f;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+
+.principles {
+  margin-top: 42px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.principles div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.principles span {
+  color: #6366f1;
+  font-size: 0.58rem;
+}
+
+.principles strong {
+  color: #d4d4d8;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* FOOTER STATEMENT */
+
+.bottomLine {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.bottomLine > span {
+  color: #52525b;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.bottomLine p {
+  max-width: 560px;
+  margin: 0;
+  color: #71717a;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 950px) {
+  .section {
+    padding: 115px 0;
+  }
+
+  .shell {
+    width: min(100% - 40px, 760px);
+  }
+
+  .introduction {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .copyColumn {
+    max-width: 650px;
+  }
+
+  .technologyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .intelligence {
+    grid-template-columns: 1fr;
+    gap: 70px;
+  }
+
+  .intelligenceVisual {
+    width: min(100%, 500px);
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 90px 0;
+  }
+
+  .shell {
+    width: min(100% - 28px, 600px);
+  }
+
+  .meta {
+    display: none;
+  }
+
+  .introduction {
+    padding: 65px 0 75px;
+  }
+
+  .headingColumn h2 {
+    font-size: clamp(3rem, 15vw, 5rem);
+  }
+
+  .technologyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .technologyCard {
+    min-height: 280px;
+  }
+
+  .intelligence {
+    padding: 100px 0;
+  }
+
+  .intelligenceVisual {
+    width: 100%;
+  }
+
+  .intelligenceCore {
+    width: 125px;
+    height: 125px;
+  }
+
+  .intelligenceCopy h3 {
+    font-size: clamp(2.6rem, 13vw, 4rem);
+  }
+
+  .bottomLine {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
