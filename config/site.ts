@@ -3,7 +3,7 @@ export const siteConfig = {
   url: "https://flowtoxy.com",
   description:
     "Flowtoxy builds intelligent software for the future of work.",
-  email: "contact@flowtoxy.com",
+  email: "ankitayadav.dev@gmail.com",
 
   product: {
     name: "OptiWork",
